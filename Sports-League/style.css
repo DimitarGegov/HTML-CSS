@@ -1,0 +1,282 @@
+*, *::after, *::before{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'PT Sans', sans-serif;
+    background-color: #0d0d0d;
+    color: #fce8b1;
+}
+
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 30px;
+}
+
+.navbar img {
+    height: 60px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fce8a3;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+
+
+
+.hero {
+    position: relative;
+    height: 90vh;
+    color: #fff;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-content,
+.navbar {
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero-content {
+    position: absolute;
+    top: 30%;
+    left: 25px;
+    transform: translateY(-50%);
+    max-width: 320px;
+    text-align: left;
+    padding: 30px;
+    border-radius: 15px;
+    color: #f2e4c3;
+}
+
+.hero-content h1 {
+    font-family: 'PT Serif', serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #fce8b1;
+    font-weight: 300;
+}
+
+
+.hero-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 190px;
+    color: #fce8a3;
+}
+
+
+
+
+.info-section {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: #171720;
+    padding: 60px 20px;
+    margin-top: -250px;
+    position: relative;
+    z-index: 5;
+}
+
+.info-box {
+    width: 40%;
+}
+
+.info-box h2 {
+    font-family: 'PT Serif', serif;
+    font-size: 1.8em;
+    color: #fce8b1;
+    font-weight: 300;
+}
+
+.info-box p {
+    margin: 20px 0;
+    color: #fce8a3;
+}
+
+.btn {
+    display: inline-block;
+    border: 1px solid #b0825c;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #b0825c;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #b0825c;
+    color: #000;
+}
+
+
+
+
+.partners {
+    text-align: center;
+    background-color: #171720;
+    padding: 50px 20px;
+    border-top: 1px solid #fce8a3;
+}
+
+.partners h2 {
+    font-family: 'PT Serif', serif;
+    color: #fce8b1;
+    font-size: 2rem;
+    padding-bottom: 20px;
+    font-weight: 300;
+}
+
+.partners p{
+    color: #fce8a3;
+}
+
+.partner-logos {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  gap: 20px; 
+  padding: 20px 0px 0px 0px;
+  padding-top: 40px;
+  border-radius: 15px; 
+  width: fit-content; 
+  margin: 30px auto;
+
+}
+
+.logo-box{
+  background-color: rgb(75, 75, 75);
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.partner-logos img {
+    height: 90px;
+    width: 100px;
+}
+
+
+
+
+.matches {
+    background-color: #fff8f0;
+    color: #bc9472;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.matches h2{
+    font-weight: 300;
+}
+
+.matches p{
+    padding: 25px 0px 5px 0px;
+    color: #2d2b2a;
+}
+
+.match-list {
+    margin-top: 30px;
+}
+
+.match-item {
+    background-color: #f4e3d0;
+    border-left: 5px solid #b28560;
+    padding: 15px;
+    margin: 10px auto;
+    width: 60%;
+    border-radius: 5px;
+    font-weight: normal;
+}
+
+.match-item p {
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    color: #3d3732;
+}
+
+
+
+
+footer {
+    background-color: #171720;
+    padding: 40px 60px;
+    color: lightgray;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-container h3 {
+    font-family: 'PT Serif', serif;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+
+.footer-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-container p {
+    color: gray;
+}
+
+.footer-container ul li a {
+    color: gray;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-container ul li a:hover {
+    color: #ffffff;
+}
+
+.footer-note {
+    text-align: left;
+    padding: 10px 0px;
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: lightgray;
+    border-top: 2px solid gray;
+}
